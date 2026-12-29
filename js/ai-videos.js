@@ -99,20 +99,4 @@ window.AI_VIDEOS = [
     preview: "videos/previews/ai-dog-ugc.mp4",
     src: "videos/ai/ai-dog-ugc.mp4"
   },
-  {
-    title: "Nexus Devin-Style Edit (V2)",
-    orientation: "vertical",
-    featured: true,
-    poster: "images/ai-posters/nexus-devin-v2.jpg",
-    preview: "videos/previews/nexus-devin-v2.mp4",
-    src: "videos/ai/nexus-devin-v2.mp4"
-  },
-  {
-    title: "Nexus Devin-Style Edit (Original)",
-    orientation: "vertical",
-    featured: true,
-    poster: "images/ai-posters/nexus-devin-v1.jpg",
-    preview: "videos/previews/nexus-devin-v1.mp4",
-    src: "videos/ai/nexus-devin-v1.mp4"
-  },
 ];

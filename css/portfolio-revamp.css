@@ -2325,3 +2325,6 @@ body {
   .exp-edu { padding: 20px; }
 }
 @media (max-width: 600px) { .hero-title-line { letter-spacing: -2px; } }
+
+/* Two vertical AI videos: keep the pair centred under the wide ones */
+@media (min-width: 901px) { .ai-landscape + .ai-vertical { grid-column: 2; } }

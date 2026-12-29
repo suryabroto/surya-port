@@ -195,6 +195,16 @@ const portfolioVideos = [
   {
     category: 'short-form',
     tag: 'Short-Form',
+    title: 'Nexus Devin-Style Edit',
+    description: 'Vertical creator edit with kinetic captions and fast, beat-led pacing.',
+    meta: 'Short Video',
+    poster: 'images/ai-posters/nexus-devin-v2.jpg',
+    preview: 'videos/previews/nexus-devin-v2.mp4',
+    src: 'videos/ai/nexus-devin-v2.mp4'
+  },
+  {
+    category: 'short-form',
+    tag: 'Short-Form',
     title: 'Short-Form Edit 01',
     description: 'Fast-paced vertical edit built for social feeds, retention, and quick replay value.',
     meta: 'Short Video',
@@ -366,8 +376,8 @@ if (projectsGrid && portfolioVideos.length) {
   `).join('') + portfolioVideos.map((video, index) => `
     <div class="project-card" data-category="${video.category}" data-animate="fade-up" data-delay="${(index % 3) * 100}">
       <div class="project-image-wrap">
-        <video class="project-img project-video-preview" muted playsinline preload="metadata">
-          <source src="${video.src}" type="video/mp4">
+        <video class="project-img project-video-preview" muted playsinline preload="metadata"${video.poster ? ` poster="${video.poster}"` : ''}>
+          <source src="${video.preview || video.src}" type="video/mp4">
         </video>
         <div class="project-overlay">
           <button class="project-zoom-btn" data-lightbox data-type="video" data-src="${video.src}" aria-label="Play ${video.title}">
