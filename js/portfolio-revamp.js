@@ -472,11 +472,11 @@ if (contactForm) {
     const subject = document.getElementById('contactSubject').value.trim() || 'New project enquiry';
     const services = Array.from(contactForm.querySelectorAll('input[name="services"]:checked'))
       .map(c => c.parentElement.textContent.trim()).join(', ') || 'Not specified';
-    const text = `Hi Vikram!\nName: ${name.value.trim()}\nEmail: ${email.value.trim()}\nSubject: ${subject}\nServices: ${services}\n\n${message.value.trim()}`;
-    const waUrl = `https://wa.me/919360186279?text=${encodeURIComponent(text)}`;
+    const text = `Hi Surya!\nName: ${name.value.trim()}\nEmail: ${email.value.trim()}\nSubject: ${subject}\nServices: ${services}\n\n${message.value.trim()}`;
+    const waUrl = `https://wa.me/917449128838?text=${encodeURIComponent(text)}`;
 
     document.getElementById('sendWhatsApp').href = waUrl;
-    document.getElementById('sendEmail').href = `mailto:vikramsakthivel77@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
+    document.getElementById('sendEmail').href = `mailto:suryaprakash.pandian2@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
     formSuccess && formSuccess.classList.add('visible');
     window.open(waUrl, '_blank', 'noopener');
   });
