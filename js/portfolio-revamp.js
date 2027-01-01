@@ -195,6 +195,106 @@ const portfolioVideos = [
   {
     category: 'short-form',
     tag: 'Short-Form',
+    title: 'Just Remember Journal Reel',
+    description: 'Product reel for an autographed journal, with glowing type and hand-written note overlays.',
+    meta: 'Short Video',
+    poster: 'images/video-posters/just-remember.jpg',
+    preview: 'videos/previews/just-remember.mp4',
+    src: 'videos/work/just-remember.mp4'
+  },
+  {
+    category: 'short-form',
+    tag: 'Short-Form',
+    title: 'Dubai Savings Reel',
+    description: 'Talking-head reel with large type placed behind the speaker.',
+    meta: 'Short Video',
+    poster: 'images/video-posters/dubai-savings.jpg',
+    preview: 'videos/previews/dubai-savings.mp4',
+    src: 'videos/work/dubai-savings.mp4'
+  },
+  {
+    category: 'short-form',
+    tag: 'Short-Form',
+    title: 'Trading Mindset Reel',
+    description: 'Trading psychology reel with neon type and live-chart overlays.',
+    meta: 'Short Video',
+    poster: 'images/video-posters/trading.jpg',
+    preview: 'videos/previews/trading.mp4',
+    src: 'videos/work/trading.mp4'
+  },
+  {
+    category: 'short-form',
+    tag: 'Short-Form',
+    title: 'YouTube Titles Reel',
+    description: 'Creator tips reel mixing talking head with paper-style motion graphics.',
+    meta: 'Short Video',
+    poster: 'images/video-posters/youtube-titles.jpg',
+    preview: 'videos/previews/youtube-titles.mp4',
+    src: 'videos/work/youtube-titles.mp4'
+  },
+  {
+    category: 'short-form',
+    tag: 'Short-Form',
+    title: 'Home Tour Reel',
+    description: 'Real estate reel that walks from the front door to the backyard.',
+    meta: 'Short Video',
+    poster: 'images/video-posters/home-tour.jpg',
+    preview: 'videos/previews/home-tour.mp4',
+    src: 'videos/work/home-tour.mp4'
+  },
+  {
+    category: 'short-form',
+    tag: 'Short-Form',
+    title: 'Over Trading Reel',
+    description: 'Dark red kinetic-type edit about over-trading.',
+    meta: 'Short Video',
+    poster: 'images/video-posters/over-trading.jpg',
+    preview: 'videos/previews/over-trading.mp4',
+    src: 'videos/work/over-trading.mp4'
+  },
+  {
+    category: 'short-form',
+    tag: 'Short-Form',
+    title: 'Editor Hiring Reel',
+    description: 'Full motion graphics reel built from 3D icons and red highlight type.',
+    meta: 'Short Video',
+    poster: 'images/video-posters/media-key.jpg',
+    preview: 'videos/previews/media-key.mp4',
+    src: 'videos/work/media-key.mp4'
+  },
+  {
+    category: 'short-form',
+    tag: 'Short-Form',
+    title: 'Turn Your Footage Into Videos',
+    description: 'Studio promo with bold captions and depth-layered type.',
+    meta: 'Short Video',
+    poster: 'images/video-posters/studio-reel.jpg',
+    preview: 'videos/previews/studio-reel.mp4',
+    src: 'videos/work/studio-reel.mp4'
+  },
+  {
+    category: 'short-form',
+    tag: 'Short-Form',
+    title: 'Luxury Home Reel',
+    description: 'Real estate reel with drone shots, interiors and an elegant end card.',
+    meta: 'Short Video',
+    poster: 'images/video-posters/luxury-home.jpg',
+    preview: 'videos/previews/luxury-home.mp4',
+    src: 'videos/work/luxury-home.mp4'
+  },
+  {
+    category: 'long-form',
+    tag: 'Long-Form',
+    title: 'Late Night Day Trader',
+    description: 'Landscape trading edit with cinematic type and chart visuals.',
+    meta: 'Long Video',
+    poster: 'images/video-posters/late-night-trader.jpg',
+    preview: 'videos/previews/late-night-trader.mp4',
+    src: 'videos/work/late-night-trader.mp4'
+  },
+  {
+    category: 'short-form',
+    tag: 'Short-Form',
     title: 'Nexus Devin-Style Edit',
     description: 'Vertical creator edit with kinetic captions and fast, beat-led pacing.',
     meta: 'Short Video',
@@ -376,7 +476,7 @@ if (projectsGrid && portfolioVideos.length) {
   `).join('') + portfolioVideos.map((video, index) => `
     <div class="project-card" data-category="${video.category}" data-animate="fade-up" data-delay="${(index % 3) * 100}">
       <div class="project-image-wrap">
-        <video class="project-img project-video-preview" muted playsinline preload="metadata"${video.poster ? ` poster="${video.poster}"` : ''}>
+        <video class="project-img project-video-preview${video.preview ? ' ai-preview' : ''}" muted loop playsinline preload="${video.preview ? 'none' : 'metadata'}"${video.poster ? ` poster="${video.poster}"` : ''}>
           <source src="${video.preview || video.src}" type="video/mp4">
         </video>
         <div class="project-overlay">
